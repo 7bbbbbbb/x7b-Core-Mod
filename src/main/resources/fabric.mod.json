@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "x7b-core",
+	"version": "${version}",
+	"name": "X7B Core",
+	"description": "The core mod of the X7b Adventure Modpack, including balance changes and bugfixes.",
+	"authors": [
+		"x7bbbbbbb"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/x7b-core/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.x7bbbbbbb.x7b_core.X7BCore"
+		],
+		"fabric-datagen": [
+			"net.x7bbbbbbb.x7b_core.X7BCoreDataGenerator"
+		],
+        "client": [
+          "net.x7bbbbbbb.x7b_core.X7BCoreClient"
+        ]
+	},
+	"mixins": [
+		"x7b-core.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
